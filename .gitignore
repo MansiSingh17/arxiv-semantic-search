@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Data
+backend/data/
+qdrant_storage/
+
+# Node
+node_modules/
+dist/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store

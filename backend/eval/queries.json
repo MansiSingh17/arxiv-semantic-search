@@ -1,0 +1,61 @@
+[
+  {
+    "query": "efficient attention for long sequences",
+    "judgments": {
+      "1041": 2,
+      "899": 1,
+      "1177": 2,
+      "6": 2,
+      "1712": 2,
+      "1089": 1,
+      "1400": 1,
+      "711": 2
+    }
+  },
+  {
+    "query": "retrieval augmented generation evaluation",
+    "judgments": {
+      "1136": 2,
+      "971": 1,
+      "1401": 2,
+      "1589": 1,
+      "152": 1,
+      "771": 1
+    }
+  },
+  {
+    "query": "mixture of experts routing stability",
+    "judgments": {
+      "1781": 1,
+      "351": 2,
+      "1861": 2,
+      "1476": 2,
+      "750": 1,
+      "559": 1
+    }
+  },
+  {
+    "query": "low rank adaptation for instruction tuning",
+    "judgments": {
+      "1560": 2,
+      "509": 2,
+      "1663": 2,
+      "1917": 2,
+      "1806": 1,
+      "436": 2,
+      "808": 1
+    }
+  },
+  {
+    "query": "speculative decoding throughput",
+    "judgments": {
+      "716": 2,
+      "1864": 2,
+      "1478": 2,
+      "891": 2,
+      "1021": 1,
+      "961": 1,
+      "1226": 1
+    }
+  }
+]

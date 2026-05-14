@@ -1,0 +1,17 @@
+INFO:     Started server process [66271]
+INFO:     Waiting for application startup.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10854.91it/s]
+/Users/mansi/Documents/MansiMasters/Project/arxiv-search/arxiv-search/backend/app/embeddings.py:19: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.dim = self.model.get_sentence_embedding_dimension()
+/Users/mansi/Documents/MansiMasters/Project/arxiv-search/arxiv-search/backend/.venv/lib/python3.11/site-packages/qdrant_client/qdrant_remote.py:282: UserWarning: Qdrant client version 1.18.0 is incompatible with server version 1.10.1. Major versions should match and minor version difference must not exceed 1. Set check_compatibility=False to skip version check.
+  show_warning(
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 7860.67it/s]
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:55176 - "POST /search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55189 - "POST /search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55192 - "POST /search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55195 - "POST /search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55198 - "POST /search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55201 - "POST /search HTTP/1.1" 200 OK
